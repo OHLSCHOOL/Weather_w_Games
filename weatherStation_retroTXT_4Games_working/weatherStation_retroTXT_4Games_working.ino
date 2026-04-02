@@ -251,7 +251,7 @@ void setup() {
   hiRacing = prefs.getInt("hiR", 0); hiGalaxian = prefs.getInt("hiG", 0);
   hiBreakout = prefs.getInt("hiB", 0); hiSnake = prefs.getInt("hiS", 0);
   
-  WiFi.begin("NETGEAR32", "freshzoo126");
+  WiFi.begin("SSID", "PASSWORD");
   configTime(-18000, 3600, "pool.ntp.org");
   for(int i=0; i<8; i++) { starX[i] = random(0, 128); starY[i] = random(0, 64); }
 }
